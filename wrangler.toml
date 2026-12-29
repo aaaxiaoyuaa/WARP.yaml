@@ -3,16 +3,11 @@ main = "_worker.js"
 compatibility_date = "2024-11-06"
 workers_dev = true
 keep_vars = true
-compatibility_flags = []
+compatibility_flags = ["nodejs_compat"]
+
+[observability]
+enabled = true
 
 [[kv_namespaces]]
 binding = "KV"
 id = "13b0367313b647b2a557e0f5bb4bb910"
-
-
-
-
-
-
-
-
